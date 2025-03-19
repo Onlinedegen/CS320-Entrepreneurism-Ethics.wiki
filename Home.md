@@ -13,6 +13,8 @@ How can AceYourInterview be the number 1 platform for interview prep, democratiz
 
 **1.C. Strategy with Ethical Impacts AND Ethical Safeguards**
 
+[PROJECT MARCH 11.pdf](https://github.com/user-attachments/files/19351960/PROJECT.MARCH.11.pdf)
+
 **1.C.2.1 OKR 2 Objective and Key Result**
 
 As a small startup, AceYourInterview aims to reach a user count of 100k job seekers
