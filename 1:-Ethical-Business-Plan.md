@@ -1,7 +1,5 @@
 Welcome to the CS320-Entrepreneurism-Ethics wiki!
 
-**1: Ethical Business Plan**
-
 **1.A. AceYourInterview**
 
 **1.B. Long Term Vision**
