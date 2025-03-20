@@ -1,4 +1,6 @@
-# 1.C.1 OKR 1
+# 1.C. Strategy with Ethical Impacts AND Ethical Safeguards
+
+## 1.C.1 OKR 1
 **1.C.1.1 OKR 1 Objective and Key Result**
 
 **1.C.1.2 OKR 1 Metric(s) with Experiment(s)**
@@ -7,7 +9,7 @@
 
 **1.C.1.4 OKR 1 Ethical Safeguard**
 
-# 1.C.2 OKR 2
+## 1.C.2 OKR 2
 [PROJECT MARCH 11.pdf](https://github.com/user-attachments/files/19351960/PROJECT.MARCH.11.pdf)
 
 **1.C.2.1 OKR 2 Objective and Key Result**
@@ -99,7 +101,7 @@ has a plethora of classes on the subject. The American Marketing Association als
 guidelines to follow in ethical marketing, including honesty, responsibility, fairness, respect,
 transparency, and citizenship.
 
-# 1.C.3 OKR 3
+## 1.C.3 OKR 3
 [AceYourInterviewOKR3.pdf](https://github.com/user-attachments/files/19352304/AceYourInterviewOKR3.pdf)
 
 **1.C.3.1 OKR 3 Objective and Key Result**
