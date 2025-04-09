@@ -156,7 +156,7 @@ certain demographics.
 | -------------      |:-------------:         | -----:        | :------------------------:|
 | Customer           | mid                    | high          | high                      |
 | Company            | mid                    | high          | high                      |
-| Universities       | high                   | high.         | mid                       |
+| Universities       | high                   | high          | mid                       |
 
 
 **Customer:** The financial risk for customers is mid as the company operates on a subscription
