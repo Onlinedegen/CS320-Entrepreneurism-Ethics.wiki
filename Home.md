@@ -1,8 +1,8 @@
 # **1: Ethical Business Plan**
 
-### **1.A. Company Name:** _AceYourInterview_
+## **1.A. Company Name:** _AceYourInterview_
 
-### **1.B. Long-Term Vision Statement**
+## **1.B. Long-Term Vision Statement**
 
 **1.B.1 Goals**
 
@@ -21,9 +21,9 @@ Unlike other interview prep platforms, we will build a cloud-based AI-powered ec
 In creating this company, we asked ourselves these questions to help direct our company's efforts:
 How can AceYourInterview be the number 1 platform for interview prep, democratizing the interview prep process so that anyone, anywhere can feel confident and prepared in their job search? How will we approach ethical concerns in the long run in terms of utilizing AI and respecting privacy?
 
-### 1.C. Strategy with Ethical Impacts AND Ethical Safeguards
+## 1.C. Strategy with Ethical Impacts AND Ethical Safeguards
 
-## 1.C.1 OKR 1
+### _1.C.1 OKR 1_
 **1.C.1.1 OKR 1 Objective and Key Result**
 
 **1.C.1.2 OKR 1 Metric(s) with Experiment(s)**
@@ -32,8 +32,7 @@ How can AceYourInterview be the number 1 platform for interview prep, democratiz
 
 **1.C.1.4 OKR 1 Ethical Safeguard**
 
-## 1.C.2 OKR 2
-[PROJECT MARCH 11.pdf](https://github.com/user-attachments/files/19351960/PROJECT.MARCH.11.pdf)
+### _1.C.2 OKR 2 [PROJECT MARCH 11.pdf](https://github.com/user-attachments/files/19351960/PROJECT.MARCH.11.pdf)_
 
 **1.C.2.1 OKR 2 Objective and Key Result**
 
@@ -124,8 +123,7 @@ has a plethora of classes on the subject. The American Marketing Association als
 guidelines to follow in ethical marketing, including honesty, responsibility, fairness, respect,
 transparency, and citizenship.
 
-## 1.C.3 OKR 3
-[AceYourInterviewOKR3.pdf](https://github.com/user-attachments/files/19352304/AceYourInterviewOKR3.pdf)
+### _1.C.3 OKR 3 [AceYourInterviewOKR3.pdf](https://github.com/user-attachments/files/19352304/AceYourInterviewOKR3.pdf)_
 
 **1.C.3.1 OKR 3 Objective and Key Result**
 
