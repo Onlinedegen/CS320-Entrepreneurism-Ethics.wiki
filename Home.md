@@ -21,7 +21,7 @@ Unlike other interview prep platforms, we will build a cloud-based AI-powered ec
 In creating this company, we asked ourselves these questions to help direct our company's efforts:
 How can AceYourInterview be the number 1 platform for interview prep, democratizing the interview prep process so that anyone, anywhere can feel confident and prepared in their job search? How will we approach ethical concerns in the long run in terms of utilizing AI and respecting privacy?
 
-# 1.C. Strategy with Ethical Impacts AND Ethical Safeguards
+### 1.C. Strategy with Ethical Impacts AND Ethical Safeguards
 
 ## 1.C.1 OKR 1
 **1.C.1.1 OKR 1 Objective and Key Result**
