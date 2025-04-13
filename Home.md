@@ -84,7 +84,7 @@ we will need certain measures to ensure each account belongs to a unique user. S
 identification processes are a non-starter, but we will verify each account with a phone number
 (that can only be used once per account). As such, we will have to store that data on databases
 and protect it against data breaches and data leaks. Last year, there was famously a data leak of
-2.9 billion records, including social security numbers.
+2.9 billion records, including social security numbers.[1]
 
 | Stakeholder        | Financial Risk         | Privacy Risk  | Conflicting Interest Risk |
 | -------------      |:-------------:         | -----:        | :------------------------:|
@@ -119,9 +119,9 @@ first year without controversy would show that it is adequate. An absence of any
 shows nothing is going wrong.
 
 A brief idea to implement this goal would be to use Coursera courses on PR. Coursera
-has a plethora of classes on the subject. The American Marketing Association also has a set of
+has a plethora of classes on the subject.[2] The American Marketing Association also has a set of
 guidelines to follow in ethical marketing, including honesty, responsibility, fairness, respect,
-transparency, and citizenship.
+transparency, and citizenship.[3]
 
 ### _1.C.3 OKR 3 [AceYourInterviewOKR3.pdf](https://github.com/user-attachments/files/19352304/AceYourInterviewOKR3.pdf)_
 
