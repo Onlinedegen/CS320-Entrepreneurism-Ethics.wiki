@@ -28,7 +28,7 @@ How can AceYourInterview be the number 1 platform for interview prep, democratiz
 
 **1.C.1.2 OKR 1 Metric(s) with Experiment(s)**
 
-**1.C.1.2 OKR 1 Ethical Impact(s)/Issues(s)**
+**1.C.1.3 OKR 1 Ethical Impact(s)/Issues(s)**
 
 **1.C.1.4 OKR 1 Ethical Safeguard**
 
@@ -150,7 +150,7 @@ test group to simulate real users from various backgrounds. The group will also 
 feedback at the end of their session to get a better sense of the AI’s effectiveness at targeting
 certain demographics.
 
-**1.C.3.2 OKR 3 Ethical Impact(s)/Issues(s)**
+**1.C.3.3 OKR 3 Ethical Impact(s)/Issues(s)**
 
 | Stakeholder        | Financial Risk         | Privacy Risk  | Conflicting Interest Risk |
 | -------------      |:-------------:         | -----:        | :------------------------:|
