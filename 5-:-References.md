@@ -1,6 +1,3 @@
-# 1.C.1 OKR 1
-add refs here
-
 # 1.C.2 OKR 2
 [1] M. Snider, “National Public Data confirms massive data breach included Social Security
 numbers,” USA TODAY, Aug. 17, 2024.
