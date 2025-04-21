@@ -1,6 +1,4 @@
-# **1: Ethical Business Plan**
-
-## **1.A. Company Name:** _AceYourInterview_
+## **1.A. Company Name:** AceYourInterview
 
 ## **1.B. Long-Term Vision Statement**
 
