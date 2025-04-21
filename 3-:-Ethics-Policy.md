@@ -24,3 +24,4 @@ Co-founder of Black in AI and founder of Distributed Artificial Intelligence Res
  
 **Satya Nadella**
 
+Chairman and CEO of Microsoft. With his extensive knowledge in both engineering and executive management, he will be quite the powerhouse addition to the board. Within Microsoft, Satya has been instrumental in spearheading Microsoft's shift to cloud computing and AI-powered solutions. His expertise will guide the integration of cutting-edge AI with robust business strategies, ensuring our platform remains ahead of industry trends while maintaining operational excellence and sustainable growth.
