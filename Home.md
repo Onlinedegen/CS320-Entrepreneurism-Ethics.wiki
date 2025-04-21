@@ -23,14 +23,72 @@ How can AceYourInterview be the number 1 platform for interview prep, democratiz
 
 ## 1.C. Strategy with Ethical Impacts AND Ethical Safeguards
 
-### _1.C.1 OKR 1_
+### _1.C.1 OKR 1 [OKR1 Rewritten_AceYourInterview.pdf](https://github.com/user-attachments/files/19830507/OKR1.Rewritten_AceYourInterview.pdf)_
+
 **1.C.1.1 OKR 1 Objective and Key Result**
+
+AceYourInterview aims to provide an engaging, respectful, and human-like AI experience 
+during interview simulations. The primary goal is to ensure high client satisfaction by 
+making AI interactions feel natural, accurate, and human-centric. This includes refining 
+speech patterns, avoiding rude or offensive behavior, responding accurately to user inputs, 
+and incorporating interpersonal, non-technical conversation elements. 
+
+Key Results: 
+* Use speech data to make AI voices sound less robotic and more natural. 
+* Ensure the AI communicates respectfully and avoids offensive language. 
+* Improve accuracy in AI responses to align with user input intent. 
+* Enhance the AI’s interpersonal abilities by including casual, non-technical questions.
 
 **1.C.1.2 OKR 1 Metric(s) with Experiment(s)**
 
+To gauge progress on this OKR, the following metrics and experiments will be employed:
+ 
+**Speech Naturalness:**
+ 
+Track user ratings on AI voice naturalness (target average: 4.5 out of 5). Conduct A/B tests 
+between current voice models and new speech-trained versions to assess improvements in 
+perceived naturalness.
+ 
+**Respectful Language Detection:**
+ 
+Implement sentiment analysis tools and flagging systems to detect and reduce any rude or 
+offensive AI responses. Monitor the frequency of flagged interactions and aim for a 90%+ 
+user satisfaction rate in post-interview surveys.
+ 
+**Response Accuracy:**
+ 
+Measure the correctness of AI responses through a combination of expert review and user 
+feedback. Collect data on misinterpretations and incorrect answers, aiming for less than 5% 
+error rates in critical use cases.
+ 
+**Interpersonal Interaction Ratings:**
+ 
+Introduce light, non-technical questions during interview simulations and survey users on 
+engagement quality. Target: 80%+ of users find AI interactions personable and realistic.
+ 
+Feedback mechanisms will be added directly into the platform, allowing users to flag 
+inaccurate or inappropriate behavior and suggest improvements in real time. These insights 
+will guide iterative updates to the AI’s behavior, tone, and knowledge base.
+
 **1.C.1.3 OKR 1 Ethical Impact(s)/Issues(s)**
 
+To responsibly deliver on the above goals, several ethical considerations must be addressed:
+| Stakeholder        | Financial Risk         | Privacy Risk  | Conflicting Interest Risk |
+| -------------      |:-------------:         | -----:        | :------------------------:|
+| Customer           | Low                    | Medium           | Medium                       |
+| Company            | High                   | Low           | Medium                       |
+
+**Analysis of Ethical Impact Risk:**
+
+**Customer Stakeholder:**
+Financial risk is minimal, as the system doesn't require payment or store financial details for the majority of users. Privacy risk is medium due to the use of speech data for training purposes—data must be anonymized and collected with informed consent. Conflicting interest risk is medium; users expect a respectful and private interaction, while the company may be incentivized to collect interaction data to improve performance.
+
+**Company Stakeholder:**
+Financial risk is high due to reputational exposure in the event of offensive AI behavior or data misuse. Privacy risk is low if data governance and consent mechanisms are properly implemented. Conflicting interest risk remains medium, as there is a balance between innovation (e.g., more detailed data for training) and the ethical limits of AI-human interaction.
+
 **1.C.1.4 OKR 1 Ethical Safeguard**
+
+Ethical safeguards will include explicit user consent for data usage, transparency about how conversations are stored and analyzed, and regular ethical audits to ensure that AI behavior remains within respectful and culturally aware boundaries.
 
 ### _1.C.2 OKR 2 [PROJECT MARCH 11.pdf](https://github.com/user-attachments/files/19351960/PROJECT.MARCH.11.pdf)_
 
