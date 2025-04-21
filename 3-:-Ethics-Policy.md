@@ -20,6 +20,7 @@ A renowned digital activist and computer scientist who formerly worked as a rese
 
 **Timnit Gebru**
 
-
+Co-founder of Black in AI and founder of Distributed Artificial Intelligence Research Institute. She is also a digital activist and computer scientist who has been at the forefront of exposing and addressing algorithmic bias. As an advocate for the ethical development of technology, she will be a great addition to the board. Her expertise in AI fairness and data ethics will help our company build systems that are not only innovative but also socially responsible. This will ensure that our technology remains inclusive, fair, and culturally sensitive to our users.
+ 
 **Satya Nadella**
 
