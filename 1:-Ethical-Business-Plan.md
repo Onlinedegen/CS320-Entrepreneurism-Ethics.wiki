@@ -182,7 +182,7 @@ will be sent over the development team within the company. This data will be use
 the AI to accurately gather the right information according to the client’s needs as well as testing
 on their knowledge to make room for improvements. Key stakeholders in this would be the
 clients, the company providing the software, and possibly universities where they could offer
-interview preparation services to their students, making it even more asscessible.
+interview preparation services to their students, making it even more accessible.
 
 **1.C.3.2 OKR 3 Metric(s) with Experiment(s)**
 
