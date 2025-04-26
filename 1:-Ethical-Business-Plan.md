@@ -143,7 +143,7 @@ and protect it against data breaches and data leaks. Last year, there was famous
 
 **Analysis of Ethical Impact Risk:**
 
-▪ **Customer Stakeholder**: The financial risk is rated as low—we do not plan on store
+**Customer Stakeholder**: The financial risk is rated as low—we do not plan on store
 sensitive financial information such as credit/debit card numbers. We rate the privacy risk
 as middling, because we won’t store very extensive information about our users to verify
 identity. Just a phone number is enough. Because of that we don’t rate it high. The
@@ -151,7 +151,7 @@ conflicting interest risk is middling; although users may want complete privacy,
 not ask too much of our users, so we assume that the majority of people would not mind
 the measures we take to ensure the integrity of our product.
 
-▪ **Company Stakeholder**: The financial risk is rated as high. We obviously want to build a
+**Company Stakeholder**: The financial risk is rated as high. We obviously want to build a
 good public image for our company. The last thing we need is a data leak that could
 potentially kill our fledgling startup. The privacy risk is low, because it should not hurt
 the operations of our startup directly. We rate the conflicting interest risk at medium,
