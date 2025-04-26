@@ -138,8 +138,8 @@ and protect it against data breaches and data leaks. Last year, there was famous
 
 | Stakeholder        | Financial Risk         | Privacy Risk  | Conflicting Interest Risk |
 | -------------      |:-------------:         | -----:        | :------------------------:|
-| Customer           | Low                    | Mid           | Mid                       |
-| Company            | High                   | Low           | Mid                       |
+| Customer           | Low                    | Medium           | Medium                       |
+| Company            | High                   | Low           | Medium                       |
 
 **Analysis of Ethical Impact Risk:**
 
@@ -204,9 +204,9 @@ certain demographics.
 
 | Stakeholder        | Financial Risk         | Privacy Risk  | Conflicting Interest Risk |
 | -------------      |:-------------:         | -----:        | :------------------------:|
-| Customer           | mid                    | high          | high                      |
-| Company            | mid                    | high          | high                      |
-| Universities       | high                   | high          | mid                       |
+| Customer           | Medium                    | High          | High                      |
+| Company            | Medium                    | High          | High                      |
+| Universities       | High                   | High          | Medium                       |
 
 
 **Customer:** The financial risk for customers is mid as the company operates on a subscription
