@@ -31,12 +31,6 @@ making AI interactions feel natural, accurate, and human-centric. This includes 
 speech patterns, avoiding rude or offensive behavior, responding accurately to user inputs, 
 and incorporating interpersonal, non-technical conversation elements. 
 
-Key Results: 
-* Use speech data to make AI voices sound less robotic and more natural. 
-* Ensure the AI communicates respectfully and avoids offensive language. 
-* Improve accuracy in AI responses to align with user input intent. 
-* Enhance the AI’s interpersonal abilities by including casual, non-technical questions.
-
 **1.C.1.2 OKR 1 Metric(s) with Experiment(s)**
 
 To gauge progress on this OKR, the following metrics and experiments will be employed:
