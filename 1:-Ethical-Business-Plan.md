@@ -123,7 +123,7 @@ many people sign up based on this feature.
 We also wish to ensure user satisfaction. We will send out a survey to our users. We will
 ask them how useful they find our service for interview prep, if they would recommend our
 platform to others, how smooth it is, all out of 5 starts. We will also ask to rate our service
-overall out of 5 stars, with 4.5 also being the target rating. Users will be prompted to for new
+overall out of 5 stars, with 4.5 also being the target rating. Users will be prompted to request for new
 features they would like to be added to our platform or any other feedback they would like to see
 implemented to improve our rating.
 
