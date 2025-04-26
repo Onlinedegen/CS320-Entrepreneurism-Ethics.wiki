@@ -4,7 +4,7 @@
 
 **1.B.1 Goals**
 
-Our goals at AceYourInterivew are to provide an affordable and accessible way to provide our interview services to the general public while also being most reliable and relevant interview prep platform with seamless AI integration. We also aim to respect the privacy of our users while maintaining a safe and secure platform.
+Our goals at AceYourInterivew are to provide an affordable and accessible way to provide our interview services to the general public while also being the most reliable and relevant interview prep platform with seamless AI integration. We also aim to respect the privacy of our users while maintaining a safe and secure platform.
 
 **1.B.2 Idea Origination**
 
