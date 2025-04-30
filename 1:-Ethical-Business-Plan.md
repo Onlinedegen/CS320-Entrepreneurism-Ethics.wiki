@@ -205,7 +205,7 @@ certain demographics.
 | Stakeholder        | Financial Risk         | Privacy Risk  | Conflicting Interest Risk |
 | -------------      |:-------------:         | -----:        | :------------------------:|
 | Customer           | Medium                    | High          | High                      |
-| Company            | Medium                    | High          | High                      |
+| Company            | High                    | High          | High                      |
 | Universities       | High                   | High          | Medium                       |
 
 
